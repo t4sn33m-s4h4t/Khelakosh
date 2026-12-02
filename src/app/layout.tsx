@@ -22,12 +22,30 @@ export const metadata: Metadata = {
   description:
     "বাংলাদেশের প্রাচীন, ঐতিহ্যবাহী ও আধুনিক গ্রাম্য খেলার সংগ্রহশালা — প্রতিটি খেলার নিয়ম, খেলোয়াড় সংখ্যা ও প্রয়োজনীয় সরঞ্জাম বাংলায়।",
   icons: { icon: "/favicon.svg" },
+  metadataBase: new URL("https://khelakosh.vercel.app"),
   openGraph: {
     title: "খেলাকোষ — বাংলাদেশের গ্রাম্য খেলা",
     description:
       "কাবাডি, ডাংগুলি, কানামাছি, লুকোচুরি, সাত চারা, লুডু, ক্যারামসহ ৪৫টি গ্রাম্য খেলার নিয়ম ও সরঞ্জাম।",
+    url: "https://khelakosh.vercel.app",
+    siteName: "খেলাকোষ",
     type: "website",
     locale: "bn_BD",
+    images: [
+      {
+        url: "https://raw.githubusercontent.com/t4sn33m-s4h4t/Khelakosh/main/screenshot.png",
+        width: 1280,
+        height: 800,
+        alt: "খেলাকোষ — বাংলাদেশের গ্রাম্য খেলা",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "খেলাকোষ — বাংলাদেশের গ্রাম্য খেলা",
+    description:
+      "কাবাডি, ডাংগুলি, কানামাছি, লুকোচুরি, সাত চারা, লুডু, ক্যারামসহ ৪৫টি গ্রাম্য খেলার নিয়ম ও সরঞ্জাম।",
+    images: ["https://raw.githubusercontent.com/t4sn33m-s4h4t/Khelakosh/main/screenshot.png"],
   },
 };
 
