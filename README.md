@@ -54,8 +54,18 @@
 
 ## চালানো
 
+লোকাল ডেভেলপমেন্টের জন্য:
+
 ```bash
 npm install
+npm run dev
+```
+
+তারপর ব্রাউজারে http://localhost:3000 খুলুন।
+
+প্রোডাকশন বিল্ডের জন্য:
+
+```bash
 npm run build
 npm start
 ```
